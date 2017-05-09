@@ -15,7 +15,8 @@ Welcome to the neo4j-javascript-driver wiki!
 [Driver API](https://neo4j.com/docs/api/javascript-driver/1.2/)
 
 ### Driver 1.1
-[Changelog](https://github.com/neo4j/neo4j-javascript-driver/wiki/1.1-changelog)
+
+[Changelog](https://github.com/neo4j/neo4j-javascript-driver/wiki/1.1-changelog)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.1/drivers/)  
 [Driver API](https://neo4j.com/docs/api/javascript-driver/1.1/)
 
