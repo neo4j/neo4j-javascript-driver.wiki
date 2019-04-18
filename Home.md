@@ -3,6 +3,9 @@ Welcome to the neo4j-javascript-driver wiki!
 
 [Recent releases](https://github.com/neo4j/neo4j-javascript-driver/releases)
 
+### Driver 2.0
+[Changelog](https://github.com/neo4j/neo4j-javascript-driver/wiki/2.0-changelog)
+
 ### Driver 1.7
 [Changelog](https://github.com/neo4j/neo4j-javascript-driver/wiki/1.7-changelog)  
 [Driver manual](https://neo4j.com/docs/developer-manual/3.5/drivers/)  
