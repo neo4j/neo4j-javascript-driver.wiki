@@ -9,8 +9,8 @@ Please read our [Driver Migration Guide](https://neo4j.com/docs/migration-guide/
 
 ## Driver 4.3
 [Changelog](https://github.com/neo4j/neo4j-javascript-driver/wiki/4.3-changelog)  
-[Driver manual](https://neo4j.com/docs/javascript-manual/4.2/)   
-[Driver API](https://neo4j.com/docs/api/javascript-driver/4.2/)
+[Driver manual](https://neo4j.com/docs/javascript-manual/4.3/)   
+[Driver API](https://neo4j.com/docs/api/javascript-driver/4.3/)
      
 
 ## Driver 4.2
